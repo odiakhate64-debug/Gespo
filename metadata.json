@@ -1,0 +1,6 @@
+{
+  "name": "Créances ERP",
+  "description": "Système moderne de gestion et suivi des créances clients, limites de crédit et versements pour PME de distribution.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
